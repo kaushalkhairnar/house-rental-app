@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Housely - Real Estate & House Rental App 🏡
 
 A modern, premium React Native Expo real estate rental application built with **TypeScript**, **Expo Router**, and the **Housely** design system (Google Stitch inspired).
@@ -200,3 +201,6 @@ npm run ios
 ```bash
 npm run web
 ```
+=======
+# house-rental-app
+>>>>>>> 8eba5d95b711a4e6e4a1c81990f3f18cbbfd039e
