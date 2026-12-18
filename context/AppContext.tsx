@@ -202,6 +202,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       }
     }
   }, []);
+  
 
   useEffect(() => {
     let active = true;
